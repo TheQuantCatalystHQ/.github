@@ -1,6 +1,6 @@
 <div align="center">
 
-# QuantCatalyst Research
+<img src="https://raw.githubusercontent.com/TheQuantCatalystHQ/.github/main/profile/GITHUB_Banner_QuantCatalyst%20research.png" alt="QuantCatalyst Research" width="100%">
 
 ### Quantitative Research · Blockchain Intelligence · Automation
 
